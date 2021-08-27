@@ -17,7 +17,7 @@
 
 # Code Snips
 
-## Converting CSV to parquet
+**Converting CSV to parquet**
 
 `import pandas as pd`
 
