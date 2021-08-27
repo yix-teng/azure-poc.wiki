@@ -15,28 +15,14 @@
 
 
 
+# Code Snips
 
-`-- This is auto-generated code`
-`SELECT`
-    `customer.id`
-`FROM`
-    `OPENROWSET(`
-        `BULK 'https://scbpocdev.dfs.core.windows.net/sqlservlessinternalselfmanaged/account.parquet',`
-        `FORMAT='PARQUET'`
-    `) AS account`
-    `JOIN`
-    `OPENROWSET(`
-        `BULK 'https://scbpocdev.dfs.core.windows.net/sqlservlessinternalselfmanaged/customer.parquet',`
-        `FORMAT='PARQUET'`
-    `) AS customer`
-    `on account.customer_id = customer.id`
-
-
-
-
+`Converting CSV to parquet`
 
 `import pandas as pd`
+
 `df = pd.read_csv('/mnt/Data/ubuntu-link/Downloads/mockdata/customer_100k.csv')`
+
 `df.to_parquet('output.parquet')`
 
 
