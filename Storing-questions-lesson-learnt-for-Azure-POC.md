@@ -4,6 +4,14 @@
 * what is the usage of Interactive authoring? Had to enable this during sourcing of data into synpase workspace via the Data Copy Tool.
 * how often does Cost analysis get updated?
 * for synapse serverless sql , how are data been processed? are they stored in memory or on disk as well?
+* how to restrict users from creating/configuring Apache Spark pool? or at code level?
+* why always get AVAILABLE_WORKSPACE_CAPACITY_EXCEEDED error?
+* synpase spark pool often times get stuck running when there is an error with the script. why is that so? how to prevent?
+* External table 'tpcdb.dbo.catalog_page' is not accessible because content of directory cannot be listed., for sql scripts.
+* synpase can use sql scripts to query spark managed tables, but not spark views?
+* synpase can use sql scripts to query spark unmanaged tables?
+* synpase can use sql scripts to query parquet files from another container?
+* can't tell from the synpase data integration tool what error is from the DB.
 
 # Findings
 * serverless cannot store data in synpase, hence can only query external tables *
@@ -13,13 +21,17 @@
 * need to use tags to quantify the cost
 * synapse analytics IDE not developer friendly, need to refresh when connections are created. 
 * tagging happens only at service level, hence if want to test in parallel, then have to create separate services to test at the same time. 
-
+* for a cold spark cluster, it would take up to 5 mins to create the spark cluster in synpase
 
 **synapse spark pool**
 * always considered serverless and can be scaled based on configuration
 * spark 3.1 (python3.8, delta_lake 1.0) is still under preview , spark 2.4 (python3.6, delta_lake 0.6) is default
 * spark is always serverless, hence the first call to create session will take very long
 * Best practice, requires users to stop the notebook session, if not it'll be the idle connection timeout settings
+
+**SPARK**
+
+[apache-spark-performance](https://docs.microsoft.com/en-us/azure/synapse-analytics/spark/apache-spark-performance)
 
 # Code Snips
 
