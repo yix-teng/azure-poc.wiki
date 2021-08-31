@@ -35,6 +35,10 @@
 
 [apache-spark-performance](https://docs.microsoft.com/en-us/azure/synapse-analytics/spark/apache-spark-performance)
 
+# Approach
+* for each test case, to create individual cluster and tag it to the test case, then stop it and give teams the scripts to run.
+
+
 # Code Snips
 
 **Converting CSV to parquet**
