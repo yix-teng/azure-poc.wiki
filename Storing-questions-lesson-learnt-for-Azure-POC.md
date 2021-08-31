@@ -11,7 +11,8 @@
 * synpase can use sql scripts to query spark managed tables, but not spark views?
 * synpase can use sql scripts to query spark unmanaged tables?
 * synpase can use sql scripts to query parquet files from another container?
-* can't tell from the synpase data integration tool what error is from the DB.
+* can't tell from the synpase data integration tool which field is causing the error? when trying to load the data, alot of errors, but can't tell which field is giving the issue.
+*when loading using copy into command, the parquet partition fields are empty
 
 # Findings
 * serverless cannot store data in synpase, hence can only query external tables *
@@ -22,6 +23,7 @@
 * synapse analytics IDE not developer friendly, need to refresh when connections are created. 
 * tagging happens only at service level, hence if want to test in parallel, then have to create separate services to test at the same time. 
 * for a cold spark cluster, it would take up to 5 mins to create the spark cluster in synpase
+
 
 **synapse spark pool**
 * always considered serverless and can be scaled based on configuration
