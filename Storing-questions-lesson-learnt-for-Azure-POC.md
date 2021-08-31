@@ -37,7 +37,7 @@
 
 # Approach
 * for each test case, to create individual cluster and tag it to the test case, then stop it and give teams the scripts to run.
-
+* then run the SQL queries to get the timing and use that to multiply by the pricing of synapse service to get the estimated cost.
 
 # Code Snips
 
