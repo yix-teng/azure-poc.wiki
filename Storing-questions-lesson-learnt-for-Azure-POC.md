@@ -24,6 +24,9 @@
 * tagging happens only at service level, hence if want to test in parallel, then have to create separate services to test at the same time. 
 * for a cold spark cluster, it would take up to 5 mins to create the spark cluster in synpase
 
+**deticated sql pool (400DWU)
+* took 26 mins to load 5GB TPC data into internal tables*
+* Best approach to load data with partitions is via the PIPELINE feature*  
 
 **synapse spark pool**
 * always considered serverless and can be scaled based on configuration
