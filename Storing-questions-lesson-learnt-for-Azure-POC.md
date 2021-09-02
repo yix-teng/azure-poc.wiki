@@ -25,8 +25,8 @@
 * for a cold spark cluster, it would take up to 5 mins to create the spark cluster in synpase
 
 **serverless sql
-* partitioned file set cannot be referenced using external tables
-* partitioned file set cannot be referenced using external views
+* partitioned file set cannot be referenced using external tables (no Folder partition elimination)
+* partitioned file set cannot be referenced using external views (no Folder partition elimination)
 * Native external type is not GA for many areas
 
 
@@ -34,7 +34,7 @@
 * took 26 mins to load 5GB TPC data into internal tables*
 * Best approach to load data with partitions is via the PIPELINE feature*  
 * approach to use SAS: https://dwgeek.com/create-external-tables-in-azure-synapse-analytics.html/
-* partitioned file set cannot be referenced using external tables
+* partitioned file set cannot be referenced using external tables (no Folder partition elimination)
 * no external view concepts
 
 **synapse spark pool**
