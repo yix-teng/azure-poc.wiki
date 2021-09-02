@@ -27,6 +27,7 @@
 **deticated sql pool (400DWU)
 * took 26 mins to load 5GB TPC data into internal tables*
 * Best approach to load data with partitions is via the PIPELINE feature*  
+* approach to use SAS: https://dwgeek.com/create-external-tables-in-azure-synapse-analytics.html/
 
 **synapse spark pool**
 * always considered serverless and can be scaled based on configuration
