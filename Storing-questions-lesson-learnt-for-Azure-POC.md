@@ -64,4 +64,5 @@
 
 # TODO:
 1. test approach of importing to apache spark table, then use SQL to query
-
+1. create unmanaged external tables with spark sql (issue with partition tables creation now)
+1. look at fivetran and use theirs for spark sql runner: [https://github.com/fivetran/benchmark/blob/master/601-PopulateDatabricks.sql](https://github.com/fivetran/benchmark/blob/master/601-PopulateDatabricks.sql)
