@@ -62,5 +62,6 @@
 `df.to_parquet('output.parquet')`
 
 
-
+# TODO:
+1. test approach of importing to apache spark table, then use SQL to query
 
