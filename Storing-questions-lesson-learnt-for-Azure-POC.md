@@ -40,6 +40,7 @@
 **synapse spark pool**
 * always considered serverless and can be scaled based on configuration
 * spark 3.1 (python3.8, delta_lake 1.0) is still under preview , spark 2.4 (python3.6, delta_lake 0.6) is default
+[CREATE TABLE USING delta is not supported by Spark before 3.0.0 and Delta Lake before 0.7.0.](https://stackoverflow.com/questions/59546516/how-to-create-table-using-delta-with-spark-2-4-4)
 * spark is always serverless, hence the first call to create session will take very long
 * Best practice, requires users to stop the notebook session, if not it'll be the idle connection timeout settings
 
