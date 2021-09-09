@@ -62,8 +62,24 @@
 
 `df.to_parquet('output.parquet')`
 
+**steps to install sqlcmd on ubuntu vm**
 
-# TODO:
-1. test approach of importing to apache spark table, then use SQL to query
-1. create unmanaged external tables with spark sql (issue with partition tables creation now)
-1. look at fivetran and use theirs for spark sql runner: [https://github.com/fivetran/benchmark/blob/master/601-PopulateDatabricks.sql](https://github.com/fivetran/benchmark/blob/master/601-PopulateDatabricks.sql) else use http://www.openkb.info/2021/02/how-to-generate-tpc-ds-data-and-run-tpc.html
+`curl https://packages.microsoft.com/keys/microsoft.asc | sudo apt-key add -`
+
+`curl https://packages.microsoft.com/config/ubuntu/16.04/prod.list | sudo tee /etc/apt/sources.list.d/msprod.list`
+
+`sudo apt-get update `
+
+`sudo apt-get install mssql-tools unixodbc-dev`
+
+`wget http://archive.ubuntu.com/ubuntu/pool/main/g/glibc/multiarch-support_2.27-3ubuntu1.4_amd64.deb`
+
+`sudo apt-get install ./multiarch-support_2.27-3ubuntu1.4_amd64.deb`
+
+`sudo apt-get install mssql-tools unixodbc-dev`
+
+`echo 'export PATH="$PATH:/opt/mssql-tools/bin"' >> ~/.bash_profile`
+
+`echo 'export PATH="$PATH:/opt/mssql-tools/bin"' >> ~/.bashrc`
+
+`source ~/.bashrc`
