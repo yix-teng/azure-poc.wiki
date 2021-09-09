@@ -83,3 +83,7 @@
 `echo 'export PATH="$PATH:/opt/mssql-tools/bin"' >> ~/.bashrc`
 
 `source ~/.bashrc`
+
+
+*TODO*
+1. write up on the lessons learnt from synapse on blog
