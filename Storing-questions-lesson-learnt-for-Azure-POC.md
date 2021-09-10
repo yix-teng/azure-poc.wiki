@@ -55,7 +55,8 @@
 
 **Synapse vs Deltabrick**
 * Pros
-* Synapse have Pipeline integration and allows for data preparation by end-users
+* Synapse have Pipeline integration and allows for data preparation by end-users with a mature secheduler and monitor (but don't have provisions for calendar runs
+
 * 
 
 
