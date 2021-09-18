@@ -5,3 +5,4 @@
 
 
 round #2, query 1- 130528114
+round #3 (3TB), query 1 -146596150
