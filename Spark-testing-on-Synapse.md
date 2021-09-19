@@ -3,3 +3,4 @@
 * only have 2 executors and max 3 with the small size (4vcpu)...to check with prasanna
 * number of executors that can be submitted for a synpase spark cluster is very restricted (check with prasanna what is the stndard practice for this)
 * after the notebook runs after a couple of hours, the web portal might get disconnected, and difficult to track the status of the submitted job.
+* after starting a notebook and closing, job seems to be stuck in limbo
