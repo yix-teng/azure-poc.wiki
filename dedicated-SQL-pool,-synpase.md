@@ -1,0 +1,1 @@
+*when using pipelines for partioned files, polybase is not possible due to lack of partition discovery
